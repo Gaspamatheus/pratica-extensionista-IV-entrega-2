@@ -43,7 +43,7 @@ facilitam a manutenção, a evolução e a publicação da solução.
 |---|---|
 | [`api/`](api) | API REST em Spring Boot + MySQL ([README](api/README.md)) e script do banco em `api/database/gado_corte.sql` |
 | [`app/`](app) | App React + Vite, responsivo e PWA com fila offline ([README](app/README.md)) |
-| [`doc/`](doc) | Documentação da configuração da infraestrutura (contêineres, rede, segurança, CI/CD), em [HTML](doc/documentacao.html) e [PDF](doc/documentacao.pdf) |
+| [`doc/`](doc) | Documentação da configuração da infraestrutura (contêineres, rede, segurança, CI/CD), em [PDF](doc/Configuracao%20da%20Infraestrutura.pdf) (formato da universidade) e [HTML](doc/documentacao.html) |
 | [`docker-compose.yml`](docker-compose.yml) | Sobe MySQL, API e app (Nginx), mais um túnel HTTPS opcional |
 | [`.env.example`](.env.example) | Senhas, chave JWT e portas usadas pelo Compose |
 | [`.github/workflows/`](.github/workflows) | CI (`ci.yml`) e CD (`cd.yml`) no GitHub Actions |
@@ -71,9 +71,9 @@ Para instalar o app no celular, que exige HTTPS, suba também o túnel:
 `docker compose --profile tunel up -d` e veja o endereço `https://...trycloudflare.com` em `docker compose logs tunel`.
 
 Para rodar sem Docker (IntelliJ e `npm run dev`), siga os READMEs de [`api/`](api/README.md) e [`app/`](app/README.md).
-Os detalhes da infraestrutura estão em [`doc/documentacao.html`](doc/documentacao.html), também em
-[PDF](doc/documentacao.pdf). Depois de editar o HTML, o PDF pode ser gerado de novo pelo Chrome:
-abra o arquivo, *Ctrl+P* e *Salvar como PDF*.
+Os detalhes da infraestrutura estão em
+[`doc/Configuracao da Infraestrutura.pdf`](doc/Configuracao%20da%20Infraestrutura.pdf), no formato da universidade,
+e também em [`doc/documentacao.html`](doc/documentacao.html).
 
 ## Tecnologias
 
